@@ -1,9 +1,8 @@
 import os
 
 LINE = (
-    "My 2026 was a four-part umbrella franchise: "
-    "I bought a new one in March, April, and October, "
-    "yet attended every sequel already soaking wet."
+    "2026, reviewed honestly: I bought a sleep tracker to fix my rest, "
+    "and it wakes me nightly at 3:14 a.m. to report I'm failing at being unconscious."
 )
 
 
