@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "2026, reviewed honestly: I bought a sleep tracker to fix my rest, "
-    "and it wakes me nightly at 3:14 a.m. to report I'm failing at being unconscious."
+    "\u2605\u2606\u2606\u2606\u2606 My 2026: sold my couch on Marketplace, "
+    "got my first five-star review: 'Clearly needed the money.'"
 )
 
 
